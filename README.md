@@ -58,7 +58,7 @@ You can also use the **"Cite this repository"** button on the right side of this
 
 ## Use of AI tools
 
-Claude (Anthropic) was used to help write analysis code and draft documentation. The author designed the study, ran all analyses and verified all results.
+AI-assisted coding tools were used to help write parts of the analysis code and documentation. The author designed the study, ran all analyses and verified all results
 
 ## License
 
